@@ -10,9 +10,9 @@ const FALLBACK_ENTRIES = [
 ];
 
 const DOMAIN_POOL = [
-  'cdn1.yourdomain.com',
-  'cdn2.yourdomain.com',
-  'cdn3.yourdomain.com'
+  'cdn1.yishuda.com',
+  'cdn2.yishuda.com',
+  'cdn3.yishuda.com'
 ];
 
 // Next.js 13+ App Router handler
